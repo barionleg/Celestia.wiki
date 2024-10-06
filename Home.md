@@ -1,5 +1,4 @@
-Welcome to the Celestia wiki!
-
+# [Welcome to the Celestia wiki!](https://github.com/barionleg/Celestia/wiki/)
 
 https://github.com/barionleg/Celestia/releases/tag/1.6.1
 
