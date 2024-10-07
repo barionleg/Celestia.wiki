@@ -1,5 +1,4 @@
-https://github.com/barionleg/Celestia/wiki/
-
+https://github.com/barionleg/Celestia/wiki/Cellestia-Controls-E‐manual/
 
 <html>
 <body>
