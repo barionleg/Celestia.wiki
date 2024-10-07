@@ -4,6 +4,7 @@ look at that SPACESCOLARSCHIP
 
 ![image](https://github.com/user-attachments/assets/d484a14e-690b-41c3-ab9c-4d6b58ff9ca2)
 
+https://aibolem.github.io/Celestia/help/CelestiaGuide.html
 
 # [A real-time space modeling /simulation  that lets you experience our universe in three dimensions.](https://aibolem.github.io/Celestia/help/CelestiaGuide.html)
 
