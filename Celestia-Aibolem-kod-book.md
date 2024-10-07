@@ -7,6 +7,11 @@ https://aibolem.github.io/Celestia/coding-standards.html
 
 ![image](https://github.com/user-attachments/assets/3bbdf18c-4606-4686-94e2-b476010e2bab)
 
+sources to download, or from our relaise page: https://github.com/barionleg/Celestia/releases/tag/1.6.2.2
+
+or from the net.:
+
+https://www.npackd.org/p/net.shatters.Celestia/1.6.2.2
 
 https://celestiaproject.space/download.html
 
