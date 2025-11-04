@@ -2,6 +2,11 @@ https://github.com/barionleg/Celestia/wiki/Cellestia-Controls-E‐manual/
 
 look at that SPACESCOLARSCHIP 
 
+20251104 21:00
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/651bf5f6-f25d-4151-9275-0ab7e97d4381" />
+
+
 ![image](https://github.com/user-attachments/assets/d484a14e-690b-41c3-ab9c-4d6b58ff9ca2)
 
 https://aibolem.github.io/Celestia/help/CelestiaGuide.html
