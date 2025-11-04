@@ -4,7 +4,7 @@ look at that SPACESCOLARSCHIP
 
 20251104 21:00
 
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/651bf5f6-f25d-4151-9275-0ab7e97d4381" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/31051183-da8a-4e4a-81e0-33ac7382b597" />
 
 
 ![image](https://github.com/user-attachments/assets/d484a14e-690b-41c3-ab9c-4d6b58ff9ca2)
