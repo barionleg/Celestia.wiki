@@ -2,7 +2,18 @@ https://github.com/barionleg/Celestia/wiki/Cellestia-Controls-E‐manual/
 
 look at that SPACESCOLARSCHIP 
 
-20251104 21:00
+20251104 21:00 
+
+Nearby_Stars_as_SPACECRAFT_Galaxy_tour_Inspelning_2025-11-04_20:50:22 
+
+სამყაროში სინქრონულად (ერთად) გადაადგილებული ახლომდებარე მზეები (ვარსკვლავები) როგორც ერთიანი ხომალდი ირაკლი ბარდაველიd3e github: barionleg (org.gro aibolem)
+
+https://youtu.be/NWoJH2n28S4
+
+# Video by barionleg: Nearby_Stars_as_SPACECRAFT_Galaxy_tour_Inspelning_2025-11-04_20:50:22
+
+[<img width="1366" height="768" alt="nearby_stars_spacecraft_bild_3" src="https://github.com/user-attachments/assets/ffd98e9b-b2b6-4133-a286-acb12ceb9ba6" />
+](https://youtu.be/NWoJH2n28S4)
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/31051183-da8a-4e4a-81e0-33ac7382b597" />
 
