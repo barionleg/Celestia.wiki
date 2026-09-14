@@ -1,5 +1,7 @@
 # [Welcome to the Celestia wiki!](https://github.com/barionleg/Celestia/wiki/)
 
+guide: https://aibolem.github.io/Celestia/help/CelestiaGuide.html
+
 https://github.com/barionleg/Celestia/releases/tag/1.6.1
 
 https://github.com/barionleg/Celestia/releases/tag/1.6.2.2
